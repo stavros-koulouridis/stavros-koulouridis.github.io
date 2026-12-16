@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    # Refresh publication and collaboration metadata on the first day of each month.
+    # Refresh publication, collaboration and thesis metadata on the first day of each month.
     - cron: "17 4 1 * *"
   workflow_dispatch:
 
@@ -35,13 +35,16 @@ jobs:
       - name: Refresh selected OpenAlex data
         run: python scripts/update_publications.py
 
-      - name: Commit changed publication data
+      - name: Refresh Nemertes and EADD thesis data
+        run: python scripts/update_theses.py
+
+      - name: Commit changed scholarly data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/publications.json
+          git add data/publications.json data/theses.json index.html
           if ! git diff --cached --quiet; then
-            git commit -m "Update selected publication data"
+            git commit -m "Update scholarly data"
             git push
           fi
 

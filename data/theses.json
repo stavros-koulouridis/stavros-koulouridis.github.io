@@ -1,0 +1,633 @@
+{
+  "source": "Nemertes and EADD",
+  "sourceUrls": [
+    "https://nemertes.library.upatras.gr/",
+    "https://phdtheses.ekt.gr/eadd/"
+  ],
+  "retrievedAt": "2026-12-16T23:45:21+00:00",
+  "undergraduateTheses": [
+    {
+      "id": "10889/33014",
+      "title": "Design and optimization of a planar antenna array with self-decoupling and metamaterial structures",
+      "authors": [
+        "Konstantinos Papandreou"
+      ],
+      "date": "2026-10-12",
+      "year": 2026,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/33014",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/28319",
+      "title": "Irradiation of internal structures of the human brain for local action on the basal ganglia",
+      "authors": [
+        "Adamantia Touli"
+      ],
+      "date": "2024-10-11",
+      "year": 2024,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/28319",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/24742",
+      "title": "Design of a 5G antenna system for mobile terminals",
+      "authors": [
+        "Ioannis Daktylidis"
+      ],
+      "date": "2023-03-07",
+      "year": 2023,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": true,
+      "url": "https://hdl.handle.net/10889/24742",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/16525",
+      "title": "Parameter study and optimal design of modern mobile networks",
+      "authors": [
+        "Georgia Vourli"
+      ],
+      "date": "2022-07-07",
+      "year": 2022,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/16525",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/16051",
+      "title": "Design of a metamaterial antenna for pneumothorax detection",
+      "authors": [
+        "Paschalina Foti"
+      ],
+      "date": "2022-03-14",
+      "year": 2022,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/16051",
+      "source": "Nemertes",
+      "note": "Supervisor confirmed in the thesis PDF; the repository metadata has no supervisor field."
+    },
+    {
+      "id": "10889/23911",
+      "title": "Evaluation of human exposure to 5G antenna near field",
+      "authors": [
+        "Asimina Solomou"
+      ],
+      "date": "2022-03",
+      "year": 2022,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/23911",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/15486",
+      "title": "Design and miniaturization of implantable antenna inside the human body for recording physiological functions of the body",
+      "authors": [
+        "Kyriaki Mitsopoulou"
+      ],
+      "date": "2021-10-14",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/15486",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/15314",
+      "title": "Α study of mobile phone antenna for 5G communications",
+      "authors": [
+        "Ioannis Kossaras"
+      ],
+      "date": "2021-10-13",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/15314",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/16102",
+      "title": "Channel simulations and statistical modeling at 5g candidate frequencies using machine learning techniques",
+      "authors": [
+        "Vasileios Theodorou"
+      ],
+      "date": "2021-10-10",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/16102",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/15043",
+      "title": "Study of wireless channel characterization parameters for fifth generation networks",
+      "authors": [
+        "Fotis Giannopoulos"
+      ],
+      "date": "2021-07-15",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/15043",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/14681",
+      "title": "Detection of air structures within the human body (Pneumothorax) utilizing an antenna array",
+      "authors": [
+        "Christos Boukourakis"
+      ],
+      "date": "2021-03-12",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14681",
+      "source": "Nemertes",
+      "note": "Supervisor confirmed in the thesis PDF; the repository metadata has no supervisor field."
+    },
+    {
+      "id": "10889/14668",
+      "title": "Characterization of a wireless satellite channel to support DVB-S Standard",
+      "authors": [
+        "Ioannis Paximadis"
+      ],
+      "date": "2021-03-11",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14668",
+      "source": "Nemertes",
+      "note": "Supervisor confirmed in the thesis PDF; the repository metadata has no supervisor field."
+    },
+    {
+      "id": "10889/14495",
+      "title": "Wireless channel characterization at frequencies 900 MHz, 1800 MHz and 2.4 GHz",
+      "authors": [
+        "Panagiotis Nastas"
+      ],
+      "date": "2021-02-14",
+      "year": 2021,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14495",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/15334",
+      "title": "Investigation and assessment of the wireless channel loss index in the human body (in body channel) for smart telemedicine applications",
+      "authors": [
+        "Maria Sotiria Matthaiou"
+      ],
+      "date": "2020-10-20",
+      "year": 2020,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/15334",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/14042",
+      "title": "Investigation of antenna topology for pneumothorax detection",
+      "authors": [
+        "Georgios Ntrenogiannis"
+      ],
+      "date": "2020-10-20",
+      "year": 2020,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14042",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/14154",
+      "title": "Optimal design of cellular network of mobile communications to support variable subscription load in a specific geographical area",
+      "authors": [
+        "Andreas Syrimis",
+        "Christodoulos Loukaidis"
+      ],
+      "date": "2020-10-02",
+      "year": 2020,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14154",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/13689",
+      "title": "Design of a model layout for measuring heart rate using doppler effect",
+      "authors": [
+        "Georgios Fetsis"
+      ],
+      "date": "2020-07-21",
+      "year": 2020,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/13689",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/13575",
+      "title": "Design of antenna built into an environmental measurement sensor for internet of things applications (IoT)",
+      "authors": [
+        "Anthi Krili"
+      ],
+      "date": "2020-03-04",
+      "year": 2020,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/13575",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/12587",
+      "title": "Wireless charge of self operating antennas in human body",
+      "authors": [
+        "Manolis Pantazis"
+      ],
+      "date": "2019-07-04",
+      "year": 2019,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/12587",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/12165",
+      "title": "Design and evaluation of wireless charging techniques for implanted devices",
+      "authors": [
+        "Ioannis Mylonas"
+      ],
+      "date": "2019-02-25",
+      "year": 2019,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/12165",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/10058",
+      "title": "Design and miniaturization of implantable antenna inside the human body for recording physiological functions of the body",
+      "authors": [
+        "Michael Paleologos"
+      ],
+      "date": "2016-08-29",
+      "year": 2016,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/10058",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/8874",
+      "title": "Μελέτη και κατασκευή doppler ραντάρ",
+      "authors": [
+        "Leonardo Zholi"
+      ],
+      "date": "2015-07-07",
+      "year": 2015,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/8874",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/5239",
+      "title": "Κυκλώματα αρνητικής αντίστασης για προσαρμογή σε κεραιών",
+      "authors": [
+        "Spyridon Stefanopoulos"
+      ],
+      "date": "2012-05-14",
+      "year": 2012,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/5239",
+      "source": "Nemertes"
+    }
+  ],
+  "postgraduateTheses": [
+    {
+      "id": "10889/15812",
+      "title": "Stroke classification in simulated electromagnetic imaging",
+      "authors": [
+        "Konstantina Pesli"
+      ],
+      "date": "2022-02-16",
+      "year": 2022,
+      "degree": "masterThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/15812",
+      "source": "Nemertes"
+    }
+  ],
+  "doctoralDirection": [
+    {
+      "id": "10889/30505",
+      "title": "Gap waveguide technology, periodic structures, and higher-order symmetries in mmwave antenna design for 5G/6G wireless communication systems",
+      "authors": [
+        "Panagiotis Petroutsos"
+      ],
+      "date": "2025-10-07",
+      "year": 2025,
+      "degree": "doctoralThesis",
+      "role": "supervisor",
+      "jointSupervision": true,
+      "url": "https://hdl.handle.net/10889/30505",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/30261",
+      "title": "Study of radiofrequency electromagnetic wave distribution and thermal rise in specialized multi-reflection environments",
+      "authors": [
+        "Ioanna Karatsi"
+      ],
+      "date": "2025",
+      "year": 2025,
+      "degree": "doctoralThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/59784",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/30261"
+    },
+    {
+      "id": "10889/30260",
+      "title": "Analysis and design of structures with electromagnetic radiation absorption properties for electromagnetic compatibility applications",
+      "authors": [
+        "Apostolos Sotiropoulos"
+      ],
+      "date": "2025",
+      "year": 2025,
+      "degree": "doctoralThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/59786",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/30260"
+    },
+    {
+      "id": "10889/12483",
+      "title": "Study of modern mobile radiofrequency systems implanted into the human body",
+      "authors": [
+        "Sofia Bakogianni"
+      ],
+      "date": "2018",
+      "year": 2018,
+      "degree": "doctoralThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/45319",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/12483"
+    }
+  ],
+  "doctoralCommittees": [
+    {
+      "id": "eadd/58501",
+      "title": "Artificial intelligence methods in wireless communications",
+      "authors": [
+        "Vasileios-Panagiotis Rekkas"
+      ],
+      "date": "2025",
+      "year": 2025,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/58501",
+      "source": "EADD"
+    },
+    {
+      "id": "10889/25626",
+      "title": "Improved design and control of resonant converters for battery charging",
+      "authors": [
+        "Alex Mirtchev"
+      ],
+      "date": "2023",
+      "year": 2023,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/54568",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/25626"
+    },
+    {
+      "id": "10889/14766",
+      "title": "Secure multimedia delivery ensuring quality of experience",
+      "authors": [
+        "Christos Tselios"
+      ],
+      "date": "2021-03-11",
+      "year": 2021,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/14766",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/15692",
+      "title": "Wireless channel characterization and radio resource management algorithms in 5th generation self-organizing networks",
+      "authors": [
+        "Panagiotis Georgakopoulos"
+      ],
+      "date": "2021",
+      "year": 2021,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/51366",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/15692"
+    },
+    {
+      "id": "10889/15217",
+      "title": "Development of nanomaterial pre-organized structures and application into multifunctional fiber composite materials",
+      "authors": [
+        "Athanasios Masouras"
+      ],
+      "date": "2021",
+      "year": 2021,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/50069",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/15217"
+    },
+    {
+      "id": "eadd/49962",
+      "title": "IoT systems and wireless power transfer protocols in ad-hoc communication networks",
+      "authors": [
+        "Ioannis Katsidimas"
+      ],
+      "date": "2020",
+      "year": 2020,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/49962",
+      "source": "EADD"
+    },
+    {
+      "id": "10889/12643",
+      "title": "Efficient wireless power transfer protocols in rechargeable sensor networks",
+      "authors": [
+        "Adelina Madhja"
+      ],
+      "date": "2019-01-30",
+      "year": 2019,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/12643",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/12314",
+      "title": "Analysis of read operation in micro-sensors based on phase change materials technology and kinematics estimation",
+      "authors": [
+        "Ilias Zacharias"
+      ],
+      "date": "2019",
+      "year": 2019,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/45613",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/12314"
+    },
+    {
+      "id": "10889/6529",
+      "title": "Σχεδιασμός, υλοποίηση και πειραματική αξιολόγηση αποδοτικών αλγορίθμων για κινητά δίκτυα αισθητήρων",
+      "authors": [
+        "Dimitra Patroumpa"
+      ],
+      "date": "2013-12-09",
+      "year": 2013,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/6529",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/6384",
+      "title": "Αποδοτικά πρωτόκολλα συλλογής δεδομένων σε ασύρματα δίκτυα αισθητήρων",
+      "authors": [
+        "Constantinos Marios Angelopoulos"
+      ],
+      "date": "2013-10-12",
+      "year": 2013,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/6384",
+      "source": "Nemertes"
+    },
+    {
+      "id": "10889/5547",
+      "title": "Wireless channel characterization measuremetns and statistical modeling in indoor and outdoor topologies with fading and interference",
+      "authors": [
+        "Theofilos Chrysikos"
+      ],
+      "date": "2012",
+      "year": 2012,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/27261",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/5547"
+    },
+    {
+      "id": "eadd/33139",
+      "title": "Numerical and experimental assessment of the effects on functional brain structures due to electromagnetic radiation of 2nd and 3rd generation mobile terminal equipment",
+      "authors": [
+        "Maria Christopoulou"
+      ],
+      "date": "2011",
+      "year": 2011,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/33139",
+      "source": "EADD"
+    },
+    {
+      "id": "10889/4014",
+      "title": "Development of systems operating at the range of non ionizing radiation for diagnostic applications and detection of brain activity",
+      "authors": [
+        "Nikolaos Asimakis"
+      ],
+      "date": "2010",
+      "year": 2010,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/27983",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/4014"
+    },
+    {
+      "id": "10889/3812",
+      "title": "Ανάπτυξη μη επεμβατικών συστημάτων υπερθερμίας για θεραπευτικές εφαρμογές εγκεφάλου",
+      "authors": [
+        "Ioannis Gouzouasis"
+      ],
+      "date": "2010",
+      "year": 2010,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/26514",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/3812"
+    },
+    {
+      "id": "10889/3811",
+      "title": "Ανάπτυξη παθητικών συστημάτων μελέτης ενδοκρανιακών θερμοκρασιακών μεταβολών και εγκεφαλικών διεργασιών",
+      "authors": [
+        "Konstantinos Karathanasis"
+      ],
+      "date": "2010",
+      "year": 2010,
+      "degree": "doctoralThesis",
+      "role": "committee",
+      "jointSupervision": false,
+      "url": "https://doi.org/10.12681/eadd/27706",
+      "source": "EADD and Nemertes",
+      "repositoryUrl": "https://hdl.handle.net/10889/3811"
+    }
+  ]
+}

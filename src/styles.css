@@ -354,6 +354,9 @@ p { margin: 0 0 var(--space-4); }
 .doctorate-list p { max-width: 85ch; margin: var(--space-1) 0; color: var(--text-muted); font-size: 13px; }
 .doctorate-list a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; font-size: 13px; font-weight: 650; }
 .registry-note { max-width: 86ch; margin: var(--space-5) 0 0; color: var(--text-muted); font-size: 12px; }
+.supervision-column > .data-freshness { margin: var(--space-4) 0 var(--space-5); }
+.supervision-column > p:not(.data-freshness, .registry-note) { color: var(--text-muted); font-size: 14px; }
+.doctorate-list small { display: block; max-width: 85ch; margin-top: var(--space-2); color: var(--text-muted); line-height: 1.5; }
 .service-list { margin: 0; padding: 0; list-style: none; }
 .service-list li { padding: var(--space-4) 0; border-top: 1px solid var(--border); }
 .service-list strong, .service-list span { display: block; }
@@ -381,7 +384,7 @@ p { margin: 0 0 var(--space-4); }
   .featured-project { grid-template-columns: 110px minmax(0, 1fr); }
   .patent-record { grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-6); }
   .record-list li { grid-template-columns: 100px minmax(0, 1fr); gap: var(--space-5); }
-  .doctorate-list li { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-5); }
+  .doctorate-list li { grid-template-columns: 150px minmax(0, 1fr); gap: var(--space-5); }
 }
 
 @media (min-width: 600px) {
