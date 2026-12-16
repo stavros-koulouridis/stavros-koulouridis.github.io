@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.next/
+.nuxt/
+.turbo/
+.cache/
+coverage/
+test-results/
+playwright-report/
+**/dryrun/
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.log
+.DS_Store

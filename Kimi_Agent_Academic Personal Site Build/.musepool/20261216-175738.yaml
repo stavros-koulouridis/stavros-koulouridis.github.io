@@ -1,0 +1,159 @@
+items:
+- short_id: p2gPNr2l
+  seed: |
+    # Narrative
+
+    A creative studio portfolio presenting work through a minimalist, editorial interface. The homepage centers on a single project display within a stylized monitor frame, surrounded by generous negative space. Navigation is sparse: studio name, index, information, and journal. The narrative flow is intentionally reduced — the site prioritizes immediate visual impact over scroll-driven storytelling. A hidden screensaver activates on idle, displaying the studio name in a custom SVG wordmark.
+
+    # Tech Stack
+
+    Next.js with Lenis smooth scroll. Swiper.js powers the horizontal project carousel with linear transition timing. Custom Octave typeface served as woff2/woff. CSS uses `:has()` selectors for page-state targeting.
+
+    # Layout
+
+    Asymmetric two-zone composition: a fixed electric blue vertical bar (~100px) anchors the left edge, while the remaining viewport hosts the content. The masthead is offset 260px down on the homepage via `transform: translateY(260px)`. Project thumbnails occupy a 16:10 aspect ratio container. Horizontal carousel with grab cursor interaction. Full-bleed screensaver overlay at z-index 120.
+
+    # Typography
+
+    Single custom font family: **Octave** — a high-contrast display serif with sharp terminals and distinctive italics. Body set at 14px with -0.2px letter-spacing. H1 at 70px/1 line-height, H2 at 34px/1.2. Tight tracking throughout creates an editorial, refined tone.
+
+    # Color
+
+    Restrained palette: near-black text `#313131` on white grounds. The sole vivid accent is the electric blue sidebar — a saturated cobalt that dominates the left edge. Selection highlight uses `#dbdbdb` (light gray). Overlay backgrounds at `#b3b3b3` with white text. Gray placeholder at `rgba(0,0,0,.1)`.
+
+    # Imagery
+
+    Full-bleed photography within the monitor frame treatment. Images span editorial, product, and portrait photography with natural color grading. The monitor frame creates a "screen within a screen" meta-composition. Thumbnails use a 16:10 crop ratio with object-fit coverage.
+
+    # Components
+
+    Project thumbnails feature hover overlays: `#b3b3b3` background with white project title, opacity 0→1 over 0.2s ease. Masthead has dual states — standard sticky top, or offset position on homepage. Screensaver is a fixed full-viewport overlay with centered SVG wordmark at 80vh height. Navigation links are minimal text with no visible hover decoration.
+
+    # Motion
+
+    Screensaver fades in over 0.3s ease when active. Project menu drops down with 0.45s ease transition, translating from -7.5px offset. Carousel uses linear timing for continuous horizontal scroll. Swiper initializes with 0.4s opacity fade. Masthead background transitions over 0.45s ease when menu opens. Lenis provides smooth scroll damping.
+
+    # Algorithms
+
+    Standard implementation, no special design.
+
+    # Material
+
+    Standard implementation, no special design.
+
+    # Craft
+
+    Custom cursor states: grab/grabbing for carousel interaction. Screensaver triggers on idle timeout. Font synthesis disabled globally (`font-synthesis: none`). Antialiased rendering enforced throughout. Zero border-radius policy — all elements are sharp-cornered.
+- short_id: h7YqlN6r
+  seed: |
+    # Narrative
+
+    A queer screen culture digital magazine featuring film reviews, interviews, photography series, and video content. The homepage presents a split-view editorial interface: left column shows a scrollable index of articles with category-coded color strips; right column displays a preview pane with featured imagery and excerpt. The narrative flow is non-linear — users can browse the index or click through to full articles. A vertical "READ MORE" sidebar with rotated text serves as a persistent CTA strip.
+
+    # Tech Stack
+
+    WordPress custom theme. Typekit web fonts (Benton Sans, Benton Sans Wide). Vanilla JS for interactions. No CSS frameworks — custom SCSS/CSS architecture. CSS animations for gradient shifts and hover states.
+
+    # Layout
+
+    Split-screen desktop layout: 50/50 column division with the left column scrollable and right column fixed. The left index uses horizontal list blocks with category hash tags and oversized titles. Right preview pane shows hero image, excerpt text, and secondary image grid. A vertical sidebar (aside.sidebar) sits at the right edge with rotated "Read More" text strips. Fixed header with minimal navigation. Mobile collapses to single-column stacked list.
+
+    # Typography
+
+    Primary typeface: **Benton Sans Wide** (extended geometric sans) for all UI, navigation, headings, and CTAs — set in uppercase with tight negative letter-spacing (-0.5px). Large display size: 30px/30px line-height for titles. Small meta size: 9px/11px for category labels and footer. Body text uses **Benton Sans** (narrower) at 12px/14.5px. The wide font creates a distinctive editorial voice with horizontal emphasis.
+
+    # Color
+
+    Category-driven color system with gradient strips fading to neutral (#e5e5e5):
+    - Review: deep blue `#3d4fc7`
+    - Photography: teal `#32b88c`
+    - Article: sky blue `#78abdb`
+    - Interview: yellow `#f5d985`
+    - Video: pink `#fabfd1`
+    - Merch: red `#f0404a`
+    - Event: lavender `#b4abd3`
+
+    Background: off-white `#f1f0f0`. Text: black `#000000`. Gradients run left-to-right on list blocks, top-to-bottom on sidebar strips.
+
+    # Imagery
+
+    Photography-led content with high-contrast editorial imagery — film stills, portrait photography, documentary captures. Hero images fill the preview pane width. Secondary images appear in pairs below excerpts. Mobile uses horizontal strips. Imagery style: queer cinema aesthetics, bold portraiture, occasional black-and-white documentary work.
+
+    # Components
+
+    **List block**: Category hash (25% width) + title (75% width) with gradient background. Border-bottom: 1px solid black.
+
+    **Sidebar strips**: Vertical text rotated 90deg reading "Read More" — three stacked strips with gradient backgrounds matching article category.
+
+    **Pop-up modal**: Fixed bottom overlay for social links with "Close" control and animated GIF preview.
+
+    **Navigation**: Minimal — fixed header with category filters (Article, Interview, Review, Video, Photography, Merchandise) and About/Events links.
+
+    # Motion
+
+    Gradient background animation on hover (`hover-GradientLeftRight` / `hover-GradientTopBottom`) — 2s ease infinite loop shifting background-position. Smooth 500ms transitions on menu toggle. Site branding has a 4000s linear infinite background-position animation (subtle vertical drift). Pop-up modal slides/fades in. Italic style change on link hover (no underline, just font-style shift).
+
+    # Algorithms
+
+    Standard implementation, no special design.
+
+    # Material
+
+    Hard-edged digital aesthetic with 1px black borders as primary structural element. No shadows, no blur, no glass. Flat color fields with gradient fades. Clean vector SVG logo with repeating "S" pattern.
+
+    # Craft
+
+    Precise 36px row heights throughout creating rhythmic grid. Consistent 1px black borders between all sections. Category color coding creates visual wayfinding without icons. The rotated vertical text in sidebar is a signature move — functional CTA that doubles as graphic element. Mobile menu uses inverted icon states (black/white swap). Custom scrollbar styling (WebKit) with #f1f0f0 track and dark thumb.
+
+    # Coherence
+
+    The split-view layout mirrors editorial print design (index + preview). Category colors create instant content taxonomy. The wide extended typeface gives everything a cinematic, horizontal feel appropriate for screen culture content. The restrained palette (black, off-white, plus one accent per category) maintains readability while allowing personality.
+- short_id: iNCU6BKL
+  seed: |
+    # Narrative
+
+    A creative design studio portfolio presenting work through a restrained, gallery-like interface. The narrative opens with an expansive blank canvas — a nearly empty light-gray hero containing only a single line of identity text and sparse navigation. This void creates anticipation before revealing project case studies in an asymmetric, staggered grid. Projects alternate between left and right alignment with varying vertical offsets, creating a rhythm of discovery as the user scrolls. The site speaks to potential clients through demonstration rather than explanation — the portfolio itself is the argument for craft.
+
+    # Tech Stack
+
+    Framer-generated site with React-based hydration. CSS custom properties (design tokens) for color system. Google Fonts loading Manrope family. Custom cursor implementation via `data-framer-cursor` attribute. Five breakpoints: 2200px+, 1700-2199px, 1200-1699px, 780-1199px, and <779px. Hidden scrollbar via `::-webkit-scrollbar { display: none; }`.
+
+    # Layout
+
+    Full-bleed sections with generous negative space. Hero section is approximately 100vh of near-solid light gray with text anchored to upper portion. Project grid uses asymmetric two-column logic: projects offset vertically (some start higher, others lower) and alternate horizontal alignment. Cards appear to float at different elevations. Footer section transitions to deep black (#181818) creating strong terminal boundary. No visible container constraints — content breathes against viewport edges.
+
+    # Typography
+
+    Manrope (500 weight) as sole font family — a geometric-humanist sans with rounded terminals. Body text at 12px base with fluid scaling across breakpoints. Tight, controlled hierarchy: navigation and labels share the same weight and size as body, creating flat typographic plane. Project titles slightly larger but maintain the same weight. All-caps treatment for category labels ("Website", "Branding"). No serif pairing, no display weights — restraint is the system.
+
+    # Color
+
+    Light-dominant palette with selective high-saturation accents. Background: `#ebebeb` (warm light gray) for hero and project sections. Text: `#181818` (near-black). Accent red: `#ff1200` used sparingly. Footer transition to `#181818` solid black. Project imagery introduces color variety — vibrant 3D renders with orange/pink/blue gradients, red-on-black branding work, soft mint product photography. Color strategy lets project work provide chromatic energy while UI remains neutral substrate.
+
+    # Imagery
+
+    Project imagery is the primary visual carrier. Four distinct project thumbnails visible: (1) Laptop mockup with yellow pill-shaped UI elements against gray tiles, (2) Vibrant 3D abstract composition with orange/pink/purple gradient cubes, (3) Black product boxes with red branding on red background, (4) Floating coffee cup with logotype on soft mint background. Images maintain consistent aspect ratios within each project card. No decorative illustration — all imagery is client work demonstration.
+
+    # Components
+
+    Minimal component system. Navigation is text-only horizontal list ("about", "work", "contact") with no visible hover states in static capture. Project cards are image containers with overlaid text labels — project name in larger text, category label beneath in smaller all-caps. No buttons, no cards with borders, no visible form elements. The "component" is the project image itself.
+
+    # Motion
+
+    Scroll-triggered entrance animations indicated by `data-framer-appear-id` attributes with initial states of `opacity:1; transform:translateY(1080px)` — elements start below viewport and translate upward on scroll. Custom cursor system active (`data-framer-cursor="15klavu"`). Smooth scroll behavior implied by Framer framework. Transform-origin set to `50% 100% 0` on main container suggesting scale/translate choreography from bottom center.
+
+    # Algorithms
+
+    Standard implementation, no special design.
+
+    # Material
+
+    Standard implementation, no special design.
+
+    # Craft
+
+    Hidden scrollbar creates seamless canvas effect. Favicon adapts to color scheme (different SVGs for light/dark modes). Apple touch icon provided. CSS custom properties for token-based color management. Framer breakpoint system with five granular responsive tiers. Will-change hints on animated elements for compositor optimization.
+
+<system-reminder>
+The risk is not borrowing too little — it is subconsciously simplifying what you borrowed. Cutting corners is forbidden in any form: never replace a reference's technique, material, structure, or motion with a cheaper version of your own. Downgrades follow repeatable patterns (illustrative, not exhaustive): input-driven motion (scroll/pointer/time) → one-shot keyframes or static states; shape-language transformation (morph/clip/mask) → the cheapest properties (scale/translate/opacity); asymmetric layout rhythm (irregular grids, editorial composition) → uniform columns and full-width stacks; layered material (blend/texture/depth) → flat single-layer fills; bespoke vessels (framing devices, illustrated components) → default cards and pills; choreographed sequences (staged, multi-step, gated) → single triggers or fakes; typographic systems (pairing/scale/font features) → swapping the font-family; styled components → library-default skins. If your version is simpler than the reference's, that is a downgrade. Implement at the reference's fidelity.
+</system-reminder>
