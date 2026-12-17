@@ -36,6 +36,18 @@ CONFIRMED_SUPERVISION = {
 MICROWIRELESS_ARCHIVE = "http://www.microcom.ece.upatras.gr/en/education/undergrad-projects.html"
 EXTERNAL_UNDERGRADUATE_THESES = [
     {
+        "id": "nemertes/25437",
+        "title": "Diagnostic technique for pneumothorax detection using an antenna array",
+        "authors": ["Aikaterini Mylona"],
+        "date": "2023-07-07",
+        "year": 2023,
+        "degree": "graduateThesis",
+        "role": "supervisor",
+        "jointSupervision": False,
+        "url": "https://hdl.handle.net/10889/25437",
+        "source": "Nemertes",
+    },
+    {
         "id": "microwireless/pocero-fraile-2010",
         "title": "Investigation of Human Exposure to Radiation from Cellular Base-Station Antennas in a Realistic Urban Environment",
         "authors": ["Lidia Pocero-Fraile"],
