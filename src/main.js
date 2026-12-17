@@ -106,8 +106,10 @@ function publicationNode(work, yearOnly) {
   heading.append(externalLink(work.url, work.title));
   const source = element("p", "publication-source");
   source.append(element("span", "", displayDate(work.date, yearOnly)));
-  const citationLabel = work.citedBy === 1 ? "OpenAlex citation" : "OpenAlex citations";
-  source.append(element("span", "", `${work.citedBy || 0} ${citationLabel}`));
+  if (work.citedBy) {
+    const citationLabel = work.citedBy === 1 ? "OpenAlex citation" : "OpenAlex citations";
+    source.append(element("span", "", `${work.citedBy} ${citationLabel}`));
+  }
   item.append(meta, heading, source);
   return item;
 }
