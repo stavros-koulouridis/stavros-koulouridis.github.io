@@ -20,7 +20,7 @@ NEMERTES_API = "https://nemertes.library.upatras.gr/server/api/discover/search/o
 EADD_SEARCH = "https://phdtheses.ekt.gr/eadd/simple-search"
 EADD_ITEM = "https://phdtheses.ekt.gr/eadd/handle/10442/"
 EADD_OAI = "https://www.didaktorika.gr/eadd-oai/request"
-QUERIES = ("Κουλουρίδης", "Koulouridis")
+QUERIES = ("Κουλουρίδης", "Κουλουρίδη", "Koulouridis")
 DEGREES = {"graduateThesis", "masterThesis", "doctoralThesis"}
 SUPERVISOR_FIELDS = ("dc.contributor.advisor", "datacite.contributor.Supervisor")
 COMMITTEE_FIELDS = ("dc.contributor.committee", "datacite.contributor.RelatedPerson")
@@ -29,6 +29,37 @@ PDF_VERIFIED_SUPERVISION = {
     "10889/14681",
     "10889/16051",
 }
+CONFIRMED_SUPERVISION = {
+    "10889/9066",
+    "10889/12611",
+}
+MICROWIRELESS_ARCHIVE = "http://www.microcom.ece.upatras.gr/en/education/undergrad-projects.html"
+EXTERNAL_UNDERGRADUATE_THESES = [
+    {
+        "id": "microwireless/pocero-fraile-2010",
+        "title": "Investigation of Human Exposure to Radiation from Cellular Base-Station Antennas in a Realistic Urban Environment",
+        "authors": ["Lidia Pocero-Fraile"],
+        "date": "2010",
+        "year": 2010,
+        "degree": "graduateThesis",
+        "role": "supervisor",
+        "jointSupervision": False,
+        "url": MICROWIRELESS_ARCHIVE,
+        "source": "MicroWireless archive",
+    },
+    {
+        "id": "microwireless/salias-2015",
+        "title": "Design and Realization of a Low Cost High Frequency Network Analyser",
+        "authors": ["Panagiotis Salias"],
+        "date": "2015",
+        "year": 2015,
+        "degree": "graduateThesis",
+        "role": "supervisor",
+        "jointSupervision": False,
+        "url": MICROWIRELESS_ARCHIVE,
+        "source": "MicroWireless archive",
+    },
+]
 
 
 def normalize(value: str) -> str:
@@ -138,10 +169,11 @@ def nemertes_record(item: dict) -> dict | None:
     supervisor = any(is_target(value) for value in supervisors)
     committee = degree == "doctoralThesis" and any(is_target(value) for value in committees)
     pdf_verified = item.get("handle") in PDF_VERIFIED_SUPERVISION
-    if not supervisor and not committee and not pdf_verified:
+    confirmed_supervision = item.get("handle") in CONFIRMED_SUPERVISION
+    if not supervisor and not committee and not pdf_verified and not confirmed_supervision:
         return None
 
-    role = "supervisor" if supervisor or pdf_verified else "committee"
+    role = "supervisor" if supervisor or pdf_verified or confirmed_supervision else "committee"
     primary_authors = values(metadata, "dc.contributor.author")
     translated_authors = values(metadata, "dc.contributor.other")
     author_choices = translated_authors if translated_authors else primary_authors
@@ -295,7 +327,7 @@ def build_dataset() -> dict:
     nemertes = nemertes_theses()
     doctorates = merge_doctorates(nemertes, eadd_theses())
     groups = {
-        "undergraduateTheses": [record for record in nemertes if record["degree"] == "graduateThesis"],
+        "undergraduateTheses": [record for record in nemertes if record["degree"] == "graduateThesis"] + EXTERNAL_UNDERGRADUATE_THESES,
         "postgraduateTheses": [record for record in nemertes if record["degree"] == "masterThesis"],
         "doctoralDirection": [record for record in doctorates if record["role"] == "supervisor"],
         "doctoralCommittees": [record for record in doctorates if record["role"] == "committee"],
@@ -330,22 +362,14 @@ def render_records(records: list[dict], list_name: str) -> str:
         year = record["year"] or "Undated"
         authors = html.escape(" · ".join(record["authors"]) or "Unknown author")
         title = html.escape(record["title"])
-        note = html.escape(record.get("note", ""))
-        link_text = "National dissertation archive" if "EADD" in record["source"] else "Nemertes record"
+        url = html.escape(record["url"], quote=True)
         lines.extend(
             [
                 "<li>",
                 f'<span>{year} · {html.escape(role_label(record))}</span>',
                 "<div>",
                 f"<h4>{authors}</h4>",
-                f"<p><em>{title}</em></p>",
-            ]
-        )
-        if note:
-            lines.append(f"<p><small>{note}</small></p>")
-        lines.extend(
-            [
-                f'<a href="{html.escape(record["url"], quote=True)}" rel="noopener noreferrer" target="_blank">{link_text} <span aria-hidden="true">↗</span></a>',
+                f'<p><em><a href="{url}" rel="noopener noreferrer" target="_blank">{title} <span aria-hidden="true">↗</span></a></em></p>',
                 "</div>",
                 "</li>",
             ]
@@ -382,20 +406,9 @@ def update_index(path: Path, dataset: dict) -> None:
     for marker, key, singular, plural in (
         ("UNDERGRADUATE COUNT", "undergraduateTheses", "thesis", "theses"),
         ("POSTGRADUATE COUNT", "postgraduateTheses", "thesis", "theses"),
-        ("DIRECTION COUNT", "doctoralDirection", "completed dissertation", "completed dissertations"),
         ("COMMITTEE COUNT", "doctoralCommittees", "dissertation", "dissertations"),
     ):
         document = replace_block(document, marker, count_label(len(dataset[key]), singular, plural))
-    retrieved = datetime.fromisoformat(dataset["retrievedAt"])
-    document = replace_block(document, "THESES UPDATED", f"{retrieved.day} {retrieved.strftime('%B %Y')}")
-    document, count = re.subn(
-        r'(<time datetime=")[^"]*(">\s*<!-- BEGIN THESES UPDATED -->)',
-        rf"\g<1>{retrieved.date().isoformat()}\g<2>",
-        document,
-        count=1,
-    )
-    if count != 1:
-        raise RuntimeError("Could not update the thesis retrieval datetime")
     path.write_text(document, encoding="utf-8")
 
 

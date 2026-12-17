@@ -4,7 +4,7 @@
     "https://nemertes.library.upatras.gr/",
     "https://phdtheses.ekt.gr/eadd/"
   ],
-  "retrievedAt": "2026-12-16T23:59:09+00:00",
+  "retrievedAt": "2026-12-17T00:27:56+00:00",
   "undergraduateTheses": [
     {
       "id": "10889/33014",
@@ -263,6 +263,20 @@
       "source": "Nemertes"
     },
     {
+      "id": "10889/12611",
+      "title": "Implantable antennas for biomedical-smart health applications and WBAN channel characterization",
+      "authors": [
+        "Konstantina Zarafeta"
+      ],
+      "date": "2019-07-15",
+      "year": 2019,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/12611",
+      "source": "Nemertes"
+    },
+    {
       "id": "10889/12587",
       "title": "Wireless charge of self operating antennas in human body",
       "authors": [
@@ -305,6 +319,20 @@
       "source": "Nemertes"
     },
     {
+      "id": "10889/9066",
+      "title": "Design and optimization of  multiple antenna systems  in a new generation wireless device for the use in MIMO technology",
+      "authors": [
+        "Chrysovalantis Kladogenis"
+      ],
+      "date": "2015-10-11",
+      "year": 2015,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "https://hdl.handle.net/10889/9066",
+      "source": "Nemertes"
+    },
+    {
       "id": "10889/8874",
       "title": "Μελέτη και κατασκευή doppler ραντάρ",
       "authors": [
@@ -319,6 +347,20 @@
       "source": "Nemertes"
     },
     {
+      "id": "microwireless/salias-2015",
+      "title": "Design and Realization of a Low Cost High Frequency Network Analyser",
+      "authors": [
+        "Panagiotis Salias"
+      ],
+      "date": "2015",
+      "year": 2015,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "http://www.microcom.ece.upatras.gr/en/education/undergrad-projects.html",
+      "source": "MicroWireless archive"
+    },
+    {
       "id": "10889/5239",
       "title": "Κυκλώματα αρνητικής αντίστασης για προσαρμογή σε κεραιών",
       "authors": [
@@ -331,6 +373,20 @@
       "jointSupervision": false,
       "url": "https://hdl.handle.net/10889/5239",
       "source": "Nemertes"
+    },
+    {
+      "id": "microwireless/pocero-fraile-2010",
+      "title": "Investigation of Human Exposure to Radiation from Cellular Base-Station Antennas in a Realistic Urban Environment",
+      "authors": [
+        "Lidia Pocero-Fraile"
+      ],
+      "date": "2010",
+      "year": 2010,
+      "degree": "graduateThesis",
+      "role": "supervisor",
+      "jointSupervision": false,
+      "url": "http://www.microcom.ece.upatras.gr/en/education/undergrad-projects.html",
+      "source": "MicroWireless archive"
     }
   ],
   "postgraduateTheses": [
