@@ -190,6 +190,9 @@ p { margin: 0 0 var(--space-4); }
 .education-record p { margin: var(--space-2) 0 0; font-size: 14px; }
 .small-copy { color: var(--text-muted); }
 .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--space-2); font-size: 14px; font-weight: 650; }
+.title-link { color: var(--text); text-decoration: none; }
+.title-link:hover { color: var(--accent); text-decoration: underline; }
+.title-link span { color: var(--accent); font-weight: 400; }
 .plain-list { margin: 0; padding: 0; list-style: none; }
 .plain-list li { margin-bottom: var(--space-3); }
 .awards-list li { padding-top: var(--space-3); border-top: 1px solid var(--border); font-size: 14px; }
