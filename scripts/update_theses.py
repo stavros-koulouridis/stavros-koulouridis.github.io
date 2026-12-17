@@ -353,7 +353,7 @@ def role_label(record: dict) -> str:
         return "Postgraduate thesis"
     if record["role"] == "committee":
         return "Examination committee"
-    return "Co-supervisor" if record.get("jointSupervision") else "Supervisor"
+    return "Advisor"
 
 
 def render_records(records: list[dict], list_name: str) -> str:
@@ -363,10 +363,13 @@ def render_records(records: list[dict], list_name: str) -> str:
         authors = html.escape(" · ".join(record["authors"]) or "Unknown author")
         title = html.escape(record["title"])
         url = html.escape(record["url"], quote=True)
+        role = role_label(record)
+        if list_name == "doctoralDirection":
+            role = f"Greece · {role}"
         lines.extend(
             [
                 "<li>",
-                f'<span>{year} · {html.escape(role_label(record))}</span>',
+                f'<span>{year} · {html.escape(role)}</span>',
                 "<div>",
                 f"<h4>{authors}</h4>",
                 f'<p><em><a href="{url}" rel="noopener noreferrer" target="_blank">{title} <span aria-hidden="true">↗</span></a></em></p>',
